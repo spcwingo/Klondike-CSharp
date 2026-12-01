@@ -1,0 +1,6 @@
+Artwork: Karnival Dose Redux
+Source: /home/jonathan/Karnival_Dose_Redux.zip, supplied by the user.
+License: CC0 1.0 Universal (public domain dedication)
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The application code is licensed separately under GPL-2.0-only.

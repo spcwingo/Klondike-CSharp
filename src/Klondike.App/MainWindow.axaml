@@ -1,0 +1,26 @@
+<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:local="clr-namespace:Klondike.App"
+        x:Class="Klondike.App.MainWindow"
+        Title="Klondike-CSharp"
+        Width="1000" Height="750" MinWidth="800" MinHeight="600">
+  <DockPanel>
+    <Menu DockPanel.Dock="Top">
+      <MenuItem Header="_Game">
+        <MenuItem Header="_New Game" InputGesture="F2" Click="NewGameClick" />
+        <MenuItem Header="_Undo" InputGesture="Ctrl+Z" Click="UndoClick" />
+        <Separator />
+        <MenuItem Header="E_xit" InputGesture="Ctrl+Q" Click="ExitClick" />
+      </MenuItem>
+      <MenuItem Header="_Options">
+        <MenuItem x:Name="DrawOne" Header="Draw _1 Card" ToggleType="Radio" GroupName="DrawMode" Click="DrawOneClick" />
+        <MenuItem x:Name="DrawThree" Header="Draw _3 Cards" ToggleType="Radio" GroupName="DrawMode" IsChecked="True" Click="DrawThreeClick" />
+      </MenuItem>
+      <MenuItem Header="_Help">
+        <MenuItem Header="_About" Click="AboutClick" />
+      </MenuItem>
+    </Menu>
+    <TextBlock x:Name="Status" DockPanel.Dock="Bottom" Margin="10,4" />
+    <local:BoardControl x:Name="Board" Focusable="True" />
+  </DockPanel>
+</Window>
